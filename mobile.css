@@ -1,0 +1,442 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+
+header{
+    background-color: #000;
+    color: #fff;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 60px;
+   /* position: relative;
+    z-index: 1;*/
+}
+
+header .logo-text h2{
+    padding: 40px;
+    font-size: 15px;
+    font-weight: 900;
+    
+}
+
+header .h-menus{
+    padding: 25px;
+}
+
+header .h-menus ul{
+    list-style-type: none;
+    display: flex;
+}
+
+header .h-menus a{
+    text-decoration: none;
+    color: rgb(254, 254, 254);
+    padding: 10px;
+    font-size: 12px;
+    font-weight: 900;
+}
+
+header .h-menus .Contact-menu{
+    background-color: #fff;
+    color: #000;
+    border-radius: 5px;
+    width: 100px;
+    text-align: center;
+}
+
+header .h-menus ul .s-menus{
+    display: none;
+    color: #000;
+    position:absolute;
+    top: 30px;
+    left: 212px;
+    width: 150px;  
+}
+
+header .h-menus ul{
+    position:relative;
+}
+
+header .h-menus ul .s-menus li{
+    background-color: #000;
+    padding: 10px;
+}
+
+header .h-menus .M-menus .show-menus:hover .s-menus{
+    display: block;
+
+}
+
+.home-page{
+    background-image: url(https://mobirise.com/extensions/startupamp/mobileapp/assets/images/mbr-1464x1080.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 900px;
+    text-align: center;
+    justify-content: center;
+    color: #fff;
+
+}
+.head {
+    padding: 90px 0px 0px 0px;
+    font-size: 50px;
+}
+ .text{
+    font-size: 25px;
+    padding: 43px  190px;
+    margin-top: 20px;
+    
+}
+.home-page .button {
+  padding:20px;
+
+}
+.home-page .button button{
+    padding:20px 30px;
+    border:none;
+    border-radius: 3px;
+    box-shadow: 0px 0px 8px 1px rgba(0,0,0,2);
+    background-color: #0a193b;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 900;
+}
+.home-page .button button:hover{
+    background-color: #080808;
+    color:#fff;
+    transition: all 0.9s ease-in-out;
+}
+.home-page .button button:nth-child(2){
+    color:#333333;
+    background-color: #ffffff;
+}
+.home-page .button button :nth-child(2):hover{
+    background-color: #bab8b8;
+    color: #020202;
+    transition: all 0.9s ease-in-out;
+
+}
+.home-page .home-layer{
+    height: 113vh;
+    position:absolute;
+    z-index:1 ;
+   
+}
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding:40px;
+}
+.logo .logo-1 i{
+    padding: 20px;
+    font-size: 100px;
+    
+}
+.logo .logo-2 i{
+    padding: 20px;
+    font-size: 100px;
+    
+}
+.logo .logo-3 i{
+    padding: 20px;
+    font-size: 100px;  
+}
+.logo .logo-1 h2,p{
+    padding: 10px;
+}
+.logo .logo-2 h2,p{
+    padding: 10px;
+}
+.logo .logo-3 h2,p{
+    padding: 10px;
+    padding-left: 15px;
+}
+
+
+
+.contents {
+    background-color: #f0f3fb;
+    padding: 80px 0px 70px 0px;
+}
+
+.con {
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    color: #0b1b40;
+    text-align: left;
+    padding: 0px 0px 40px 220px;
+    margin: 0px;
+}
+
+.context {
+    color: #102044;
+    padding: 0px 0px 40px 220px;
+    font-size: 25px;
+    line-height: 1.6;
+    text-align: left;
+    margin: 0px;
+    max-width: 1000px;
+}
+
+.history-line {
+    width: 235px;
+    height: 4px;
+    background-color: #0b1b40;
+    border: none;
+    margin: 15px 0px 0px 170px;
+}
+
+.next-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #303030;
+    padding: 65px 20px;
+}
+
+.btn-1 {
+    padding: 20px 35px;
+    margin: 0px;
+    border-radius: 3px;
+    background-color: #27375d;
+    color: white;
+    border: none;
+}
+
+.btn-2 {
+    padding: 20px 35px;
+    margin: 5px;
+    border-radius: 3px;
+    background-color: #ffffff;
+    color: #0b1b40;
+    border: none;
+}
+
+.btn-3 {
+    padding: 20px 35px;
+    margin: 5px;
+    border-radius: 3px;
+    background-color: #303030;
+    color: white;
+    border-width: 3px;
+    border-style: solid;
+    border-color: rgb(236, 236, 240);
+  
+}
+
+.capabilities {
+       padding: 70px 48px 0px 0px;
+}
+
+.next-contents {
+    padding: 0px 0px 40px 0px;
+}
+
+.cont {
+    text-align: right;
+    color: #0b1b40;
+    font-size: 50px;
+    font-weight: normal;
+    padding: 0px 230px 0px 0px;
+    margin: 15px;
+}
+
+.cont-p {
+    color: #102044;
+    font-size: 28px;
+    text-align: center;
+    margin: 0px;
+}
+
+.cap-div {
+    display:block;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 260px;
+    padding-right: 260px;
+}
+
+.cap-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 48%;
+    height: 150px;
+    padding: 50px 70px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 10px 25px #00000010;
+    box-sizing: border-box;
+}
+
+.cap-icon {
+    font-size: 55px;
+    margin-right: 30px;
+    color: #333333;
+}
+
+.cap-card h3 {
+    font-size: 20px;
+    color: #080808;
+    margin: 0px 0px 15px 0px;
+}
+
+.cap-card p {
+    font-size: 15px;
+    color: #333333;
+    margin: 0px;
+}
+
+.cap-card:hover {
+    background-color: #5351f0b0;
+    color: white;
+}
+
+.cap-card:hover h3 {
+    color: white;
+}
+
+.cap-card:hover p {
+    color: white;
+}
+
+.cap-card:hover .cap-icon {
+    color: white;
+}
+
+
+.choose-us {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #bdcff7;
+    padding: 40px 120px ;
+  
+}
+
+.choose-text {
+    width: 500px;
+    margin-left: 50px;
+}
+
+.choose-text h2 {
+    font-size: 50px;
+    color: #0b1b40;
+    margin: 0px 0px 25px 0px;
+}
+
+.choose-text p {
+    font-size: 23px;
+    color: #102044;
+    
+}
+
+.btn-4 {
+    padding: 20px 30px;
+    margin: 5px;
+    border-radius: 3px;
+    background-color: #0b1b40;
+    color: white;
+    border: none;
+}
+
+.btn-5 {
+    padding: 20px 30px;
+    border-radius: 3px;
+    background-color: white;
+    color: #0b1b40;
+    border: none;
+}
+
+
+.choose-image img {
+    width: 500px;
+    border-radius: 50px;
+    margin-right:50px;
+}
+
+
+footer{
+   color: #e6e3e3;
+   display:flex;
+   justify-content:space-between;
+   align-items: center;
+   padding: 0px 180px;
+   background-color: #2a2727;
+   height: 540px;
+
+}
+
+footer .footer-logo{
+    padding: 40px 0px 0px 0px;
+}
+.footer-about{
+    text-align: left;
+    padding: 0px 0px 0px 15px;
+}
+
+.categories h3{
+    font-size: 20px;
+    color: #ffffff;
+    margin-bottom: 30px;
+}
+
+.categories ul{
+    list-style-type: square;   
+}
+.categories ul li{
+    padding: 10px 0px;
+    color: #ffffff;
+    font-size: 15px;
+    color: skyblue;
+   
+}
+
+.contact{
+    text-align: left;
+}
+.contact h3{
+    font-size: 20px;
+    color: #ffffff;
+    text-align: left;
+    padding-left: 15px;
+    margin-bottom: 30px;
+}
+.contact-item p{
+    font-size: 15px;
+    color: #ffffff;
+    padding: 10px 20px;
+}
+
+.contact .address-heading{
+    font-size: 20px;
+    color: #ffffff;
+    margin-bottom: 30px;
+   margin-top: 20px;
+}
+hr{
+    border-width: 1px;
+    border-color: rgb(236, 236, 240);
+}
+form input, textarea {
+        width: 100%;
+        padding: 20px;
+        margin-bottom: 10px;
+        border: 1px solid #ccc;
+        background-color: #4e4d4d;
+        
+    }
+  
+
+.footer-form button{
+    padding: 20px 30px;
+    border-radius: 2px;
+    background-color: #0b1b40;
+    color: white;
+    border:none
+}
